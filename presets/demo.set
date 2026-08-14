@@ -1,0 +1,17 @@
+InpMagic=26081401
+InpSignalTimeframe=16385
+InpFastEmaPeriod=20
+InpSlowEmaPeriod=50
+InpConfirmTimeframe=16388
+InpAtrPeriod=14
+InpAllowBuy=true
+InpAllowSell=true
+InpCampaignRiskPct=1.00
+InpMaxLayers=3
+InpLayerRiskWeight=1.00
+InpDcaSpacingAtr=0.80
+InpStopAtr=2.50
+InpTargetRewardRisk=1.50
+InpMaxSpreadPoints=80.0
+InpDeviationPoints=20
+InpCloseOnTrendFlip=true
